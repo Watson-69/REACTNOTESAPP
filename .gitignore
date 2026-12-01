@@ -1,0 +1,23 @@
+# Ignore build/dependency/secret files, keep project root files
+node_modules/
+dist/
+dist-ssr/
+.env
+.env.*
+!.env.example
+*.local
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+src/
+src0/
+src1/
+src2/
+src3/
+src4/
